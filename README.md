@@ -2,6 +2,8 @@
 
 `Cyber Defense` · `Purple Teaming` · `DFIR`
 
+Working with Windows and Active Directory has shaped how I read alerts. My first question is often what routine administration would look like in the same logs.
+
 ## Three alerts. Two dashboards. One underlying event.
 
 Three alerts can tell us that three rules fired. How many independent observations do we have?
@@ -37,4 +39,5 @@ That’s the gap between **configured**, **effective** and **independently verif
 - **Detection engineering** · [Purple teaming and coverage](https://github.com/stars/vindurax/lists/purple-teaming-coverage) · [Detection rules](https://github.com/stars/vindurax/lists/detection-engineering) · [Windows telemetry](https://github.com/stars/vindurax/lists/windows-internals-telemetry)
 - **Investigation** · [Threat hunting](https://github.com/stars/vindurax/lists/threat-hunting) · [Digital forensics and incident response](https://github.com/stars/vindurax/lists/digital-forensics-ir) · [Security operations](https://github.com/stars/vindurax/lists/siem-security-operations)
 - **Identity and infrastructure** · [Active Directory](https://github.com/stars/vindurax/lists/ad-identity-security) · [Microsoft 365 and Entra ID](https://github.com/stars/vindurax/lists/microsoft-365-entra-id) · [Azure](https://github.com/stars/vindurax/lists/azure-security) · [Linux](https://github.com/stars/vindurax/lists/linux-security-telemetry)
+- **Tools and techniques** · [PowerShell & Automation](https://github.com/stars/vindurax/lists/powershell-automation) · [Network Security & Analysis](https://github.com/stars/vindurax/lists/network-security-analysis)
 - **Research and learning** · [Security research](https://github.com/stars/vindurax/lists/security-research) · [Threat intelligence](https://github.com/stars/vindurax/lists/threat-intelligence) · [Datasets and labs](https://github.com/stars/vindurax/lists/datasets-labs)
