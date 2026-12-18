@@ -32,12 +32,6 @@ That’s the gap between **configured**, **effective** and **independently verif
 
 ---
 
-## Repositories
-
-[**Tankmonitor**](https://github.com/vindurax/tankmonitor-ai) is a personal project outside cybersecurity. It checks fuel price recommendations against later observations to see whether waiting would have paid off.
-
-[**Source repositories**](https://github.com/search?q=user%3Avindurax+is%3Apublic+fork%3Afalse&type=repositories) include personal projects and legacy code. [**Forks**](https://github.com/search?q=user%3Avindurax+is%3Apublic+fork%3Aonly&type=repositories) are primarily reference copies of third-party projects. Credit belongs to the upstream authors.
-
 ## Reference library
 
 - **Detection engineering** · [Purple teaming and coverage](https://github.com/stars/vindurax/lists/purple-teaming-coverage) · [Detection rules](https://github.com/stars/vindurax/lists/detection-engineering) · [Windows telemetry](https://github.com/stars/vindurax/lists/windows-internals-telemetry)
